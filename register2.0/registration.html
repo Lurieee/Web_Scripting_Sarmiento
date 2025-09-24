@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration Form</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <h1 class="logo">Maze Site</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="registration.html">Register</a></li>
+                    <li><a href="login.php">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container form-page-container">
+            <div class="form-container">
+                <form id="registrationForm" action="register.php" method="POST">
+                    <h2>Register</h2>
+                    
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                    <span class="error" id="nameError"></span>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error" id="emailError"></span>
+                    <span id="emailStatus"></span>
+
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" required>
+                    <span class="error" id="usernameError"></span>
+                    <span id="usernameStatus"></span>
+
+                    <label for="password">Password:</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="password" name="password" required>
+                        <span class="toggle-password" id="togglePassword">🙈</span>
+                    </div>
+                    <span class="error" id="passwordError"></span>
+                    <span id="passwordStrength"></span>
+
+                    <label for="confirmPassword">Confirm Password:</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="confirmPassword" name="confirmPassword" required>
+                        <span class="toggle-password" id="toggleConfirmPassword">🙈</span>
+                    </div>
+                    <span class="error" id="confirmPasswordError"></span>
+
+                    <label>Gender:</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="gender" value="Male" required> Male</label>
+                        <label><input type="radio" name="gender" value="Female"> Female</label>
+                    </div>
+                    <span class="error" id="genderError"></span>
+
+                    <label>Hobbies:</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="hobbies[]" value="Reading"> Reading</label>
+                        <label><input type="checkbox" name="hobbies[]" value="Traveling"> Traveling</label>
+                        <label><input type="checkbox" name="hobbies[]" value="Gaming"> Gaming</label>
+                    </div>
+                    <span class="error" id="hobbiesError"></span>
+
+                    <label for="country">Country:</label>
+                    <select name="country" id="country" required>
+                        <option value="">Select Country</option>
+                        <option value="Philippines">Philippines</option>
+                        <option value="USA">USA</option>
+                        <option value="UK">UK</option>
+                    </select>
+                    <span class="error" id="countryError"></span>
+
+                    <button type="submit">Register</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 Sample Landing Page. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
